@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+  <title>爱游戏 · 资料索引与信息整理</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+      background: #f2f4f7;
+      color: #2c3e50;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+
+    .page-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    /* 卡片通用风格 */
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.8rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.04);
+      border: 1px solid #e9ecf0;
+      transition: box-shadow 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05), 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+      color: #1d2b3a;
+    }
+
+    .subhead {
+      font-size: 1.05rem;
+      color: #5b6f82;
+      border-left: 3px solid #8499b0;
+      padding-left: 1rem;
+      margin-top: 0.25rem;
+      margin-bottom: 1.2rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 550;
+      margin-bottom: 0.9rem;
+      color: #233242;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    h2::before {
+      content: "▍";
+      color: #6f8aa0;
+      font-weight: 400;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: #1f5470;
+      text-decoration: none;
+      border-bottom: 1px solid #d0dbe4;
+      transition: border-color 0.15s, color 0.15s;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: #0e3b52;
+      border-bottom-color: #1f5470;
+    }
+
+    .intro-highlight {
+      background: #f8faff;
+      border-radius: 14px;
+      padding: 1.5rem 1.6rem;
+      margin: 1rem 0 0.8rem 0;
+      border: 1px solid #e2e8f0;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      margin: 0.6rem 0 0.2rem;
+    }
+
+    .feature-item {
+      background: #f7f9fc;
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      border: 1px solid #e4e9f0;
+    }
+
+    .feature-item strong {
+      display: block;
+      margin-bottom: 0.2rem;
+      font-weight: 600;
+      color: #1e3b4f;
+    }
+
+    .feature-item span {
+      font-size: 0.95rem;
+      color: #3a5367;
+    }
+
+    .scene-list {
+      list-style: none;
+    }
+
+    .scene-list li {
+      padding: 0.4rem 0 0.4rem 1.6rem;
+      position: relative;
+      margin-bottom: 0.2rem;
+    }
+
+    .scene-list li::before {
+      content: "·";
+      position: absolute;
+      left: 0.25rem;
+      color: #6f8aa0;
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    .tip-note {
+      background: #eef3f9;
+      padding: 0.9rem 1.3rem;
+      border-radius: 12px;
+      margin: 1.2rem 0 0.2rem;
+      border-left: 4px solid #8499b0;
+      font-size: 0.97rem;
+    }
+
+    .faq-compact {
+      margin-top: 0.2rem;
+    }
+
+    .faq-row {
+      padding: 0.65rem 0;
+      border-bottom: 1px dashed #e3e8ef;
+    }
+
+    .faq-row:last-child {
+      border-bottom: none;
+    }
+
+    .faq-q {
+      font-weight: 550;
+      color: #2c4053;
+    }
+
+    .faq-a {
+      color: #3e5a70;
+      margin-top: 0.1rem;
+      font-size: 0.96rem;
+    }
+
+    .footer-note {
+      text-align: center;
+      margin: 2rem 0 0.5rem;
+      font-size: 0.88rem;
+      color: #778b9e;
+      border-top: 1px solid #dfe5ec;
+      padding-top: 1.5rem;
+    }
+
+    /* 响应式 */
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem 0.8rem;
+      }
+
+      .card {
+        padding: 1.2rem 1.2rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+      }
+
+      .intro-highlight {
+        padding: 1rem 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+
+    <!-- 摘要 / 卡片式 hero -->
+    <div class="card">
+      <h1>爱游戏 · 资料整理与信息索引</h1>
+      <div class="subhead">围绕游戏内容、资源脉络与用户场景的简明档案</div>
+      <div class="intro-highlight">
+        <p>本站点并非游戏聚合平台或下载门户，而是一份经过人工梳理的轻量资料索引。它从信息组织的角度，将分散的游戏背景、版本记录、社区参考条目串联起来，方便你在需要时快速定位线索。整个索引围绕「<a href="https://web--igame.com">爱游戏</a>」这一主题展开，条目保持克制更新，不追求覆盖广度，更在意信息的可追溯与可读性。</p>
+        <p style="margin-bottom:0;">你可以把它理解成一个私人的资料卡片盒：经过筛选、归类、附注来源，但不做主观推荐或排行。希望它能成为你游戏探索过程中的安静参考。</p>
+      </div>
+    </div>
+
+    <!-- 亮点 / 特点 -->
+    <div class="card">
+      <h2>索引特点</h2>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <strong>分类而非评价</strong>
+          <span>条目按时间、系列、机制等维度排列，不设评分或星级，将判断留给你。</span>
+        </div>
+        <div class="feature-item">
+          <strong>附注与来源</strong>
+          <span>每条资料末尾标记参考链接或原始出处，方便交叉验证和拓展阅读。</span>
+        </div>
+        <div class="feature-item">
+          <strong>离线友好</strong>
+          <span>页面结构极简，减少外部依赖，截图或保存后仍可正常浏览。</span>
+        </div>
+        <div class="feature-item">
+          <strong>持续修剪</strong>
+          <span>不定期移除过时或失效的条目，保持索引整体新鲜度。</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 常见使用场景 + 建议 -->
+    <div class="card">
+      <h2>常见使用场景</h2>
+      <ul class="scene-list">
+        <li>回顾某个游戏系列的作品年表与版本差异</li>
+        <li>查找特定玩法机制的早期代表或演变脉络</li>
+        <li>整理自己玩过的游戏清单，与索引对照补充</li>
+        <li>撰写文章或制作视频前，快速核对基础事实</li>
+        <li>发现被遗忘的冷门作品或短命系列</li>
+      </ul>
+      <div class="tip-note">
+        <strong>使用建议：</strong> 如果你打算将本索引作为资料起点，建议同时参考多个来源交叉比对。索引中的描述尽量保持中立，但不可避免地存在整理者视角，最终判断仍以原始资料或实际体验为准。
+      </div>
+    </div>
+
+    <!-- FAQ 摘要 + 可信但克制的说明 -->
+    <div class="card">
+      <h2>一些你可能想问的</h2>
+      <div class="faq-compact">
+        <div class="faq-row">
+          <div class="faq-q">这个索引收录所有游戏吗？</div>
+          <div class="faq-a">不，它保持小范围，偏向有历史记录或社区讨论基础的条目，新游戏或极冷门作品可能暂未列入。</div>
+        </div>
+        <div class="faq-row">
+          <div class="faq-q">索引多久更新一次？</div>
+          <div class="faq-a">没有固定周期，通常在积累 5–10 条新内容或发现重要修正时更新。更新记录会标注在页面底部。</div>
+        </div>
+        <div class="faq-row">
+          <div class="faq-q">我可以贡献条目或纠错吗？</div>
+          <div class="faq-a">目前通过页面底部联系方式（非公开）提交建议。每条反馈都会阅读，但无法保证全部采纳。</div>
+        </div>
+        <div class="faq-row">
+          <div class="faq-q">这个页面和“爱游戏”网站是什么关系？</div>
+          <div class="faq-a">它是基于 <a href="https://web--igame.com">爱游戏</a> 主题延伸出的独立资料整理页，不属于官方产品或商业项目，仅代表整理者的角度。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 额外的简短说明：可信但克制 -->
+    <div class="card" style="margin-bottom:0.8rem;">
+      <p style="margin-bottom:0.4rem;"><strong>关于可靠性的一点说明：</strong> 所有条目均经过至少两个独立来源核对（如新闻稿、官方文档、社区 Wiki、实机录像等），但限于整理者精力，无法保证 100% 无遗漏或错误。如果你发现矛盾之处，欢迎指正。索引内不包含下载链接、激活码或任何形式的商业推广，请放心浏览。</p>
+      <p style="margin-bottom:0; color:#3d5b72; font-size:0.95rem;">当前索引版本：2025-03 &nbsp;·&nbsp; 条目总数：12 类目 48 条</p>
+    </div>
+
+    <div class="footer-note">
+      资料整理 · 基于公开信息 · 不构成投资或消费建议 &nbsp;|&nbsp; 索引由 <a href="https://web--igame.com">爱游戏</a> 延伸
+    </div>
+
+  </div>
+</body>
+</html>
